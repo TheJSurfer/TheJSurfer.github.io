@@ -37,6 +37,26 @@
   .btn.primary:hover{background:#2ea043}
   a{color:#58a6ff}
   footer{text-align:center;color:var(--muted);margin-top:40px;font-size:.95rem}
+
+  @font-face{
+    font-family:"SF Pro Display";
+    src:url("fonts/RUIDc322627600d34c9bbf03ae6004f1f35a.ttf") format("truetype");
+    font-weight:400; font-style:normal; font-display:swap;
+  }
+  /* Force SF Pro on general page text and UI elements */
+  body, p, div, span, a, li, td, th, input, textarea, select, button {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "SF Pro", system-ui, sans-serif !important;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+  }
+  /* Use SF Pro Display for headings */
+  h1, h2, h3, h4, h5, h6 {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro", system-ui, sans-serif !important;
+  }
+  /* Use SF Mono for code blocks */
+  code, pre, kbd, samp {
+      font-family: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace !important;
+  }
 </style>
 </head>
 <body>
