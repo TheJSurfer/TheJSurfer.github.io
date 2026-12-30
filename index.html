@@ -27,6 +27,8 @@
   .cmd code{flex:1;min-width:260px;background:#010409;border:1px solid var(--border);border-radius:8px;padding:13px 15px;font-family:Consolas,"Courier New",monospace;font-size:.92rem;color:var(--accent);overflow-x:auto;white-space:nowrap}
   .cmd button{background:#238636;color:#fff;border:0;border-radius:8px;padding:0 20px;font-size:1rem;font-weight:600;cursor:pointer}
   .cmd button:hover{background:#2ea043}
+  .cmd button.run{background:#1f6feb}
+  .cmd button.run:hover{background:#388bfd}
   .hint{color:var(--muted);font-size:.92rem;margin:4px 0 10px}
   .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
   .btn{display:inline-block;border:1px solid var(--border);border-radius:8px;padding:9px 16px;color:var(--text);font-weight:600;text-decoration:none}
@@ -58,14 +60,14 @@
     <article class="card">
       <div class="card-head"><h3>Self-Signer</h3><span class="badge">Batchfile</span><span class="stars">⭐ 2</span></div>
       <p>Sign any .exe file on your PC easily with a self-signed certificate and your own custom publisher name. No installation — one PowerShell command and it starts.</p>
-      <div class="cmd"><code>irm https://raw.githubusercontent.com/TheJSurfer/signtool/main/install.ps1 | iex</code><button onclick="copyText(this,'irm https://raw.githubusercontent.com/TheJSurfer/signtool/main/install.ps1 | iex')">Copy</button></div>
+      <div class="cmd"><code>irm https://raw.githubusercontent.com/TheJSurfer/signtool/main/install.ps1 | iex</code><button onclick="copyText(this,'irm https://raw.githubusercontent.com/TheJSurfer/signtool/main/install.ps1 | iex')">Copy</button><button class="run" onclick="runTool(this,'signtool','irm https://raw.githubusercontent.com/TheJSurfer/signtool/main/install.ps1 | iex')">▶ Run</button></div>
         <p class="hint">Open PowerShell, paste, press Enter — it downloads and runs automatically.</p>
       <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/signtool/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/signtool/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/signtool">GitHub Repo</a> <a class="btn" href="https://thejsurfer.github.io/signtool/">🌐 Website</a></div>
     </article>
     <article class="card">
       <div class="card-head"><h3>File Shredder</h3><span class="badge">PowerShell</span><span class="stars">⭐ 1</span></div>
       <p>Shred files and folders securely without installing shredder apps. Pick file or folder, enter the path, confirm with 'ok' — gone for good.</p>
-      <div class="cmd"><code>irm https://raw.githubusercontent.com/TheJSurfer/file-shredder/main/install.ps1 | iex</code><button onclick="copyText(this,'irm https://raw.githubusercontent.com/TheJSurfer/file-shredder/main/install.ps1 | iex')">Copy</button></div>
+      <div class="cmd"><code>irm https://raw.githubusercontent.com/TheJSurfer/file-shredder/main/install.ps1 | iex</code><button onclick="copyText(this,'irm https://raw.githubusercontent.com/TheJSurfer/file-shredder/main/install.ps1 | iex')">Copy</button><button class="run" onclick="runTool(this,'file-shredder','irm https://raw.githubusercontent.com/TheJSurfer/file-shredder/main/install.ps1 | iex')">▶ Run</button></div>
         <p class="hint">Open PowerShell, paste, press Enter — it downloads and runs automatically.</p>
       <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/file-shredder/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/file-shredder/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/file-shredder">GitHub Repo</a> <a class="btn" href="https://thejsurfer.github.io/file-shredder/">🌐 Website</a></div>
     </article>
@@ -78,7 +80,7 @@
     <article class="card">
       <div class="card-head"><h3>Emergency Rescue</h3><span class="badge">Batchfile</span><span class="stars">⭐ 1</span></div>
       <p>Emergency Ultimate Privilege & System Recovery Shell for Windows — for when malware locks your doors, disables your tools and strips your Administrator rights. Use as a last resort.</p>
-      <div class="cmd"><code>irm https://raw.githubusercontent.com/TheJSurfer/emergency-rescue/main/install.ps1 | iex</code><button onclick="copyText(this,'irm https://raw.githubusercontent.com/TheJSurfer/emergency-rescue/main/install.ps1 | iex')">Copy</button></div>
+      <div class="cmd"><code>irm https://raw.githubusercontent.com/TheJSurfer/emergency-rescue/main/install.ps1 | iex</code><button onclick="copyText(this,'irm https://raw.githubusercontent.com/TheJSurfer/emergency-rescue/main/install.ps1 | iex')">Copy</button><button class="run" onclick="runTool(this,'emergency-rescue','irm https://raw.githubusercontent.com/TheJSurfer/emergency-rescue/main/install.ps1 | iex')">▶ Run</button></div>
         <p class="hint">Open PowerShell, paste, press Enter — it downloads and runs automatically (Administrator approval may be requested).</p>
       
       <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/emergency-rescue/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/emergency-rescue/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/emergency-rescue">GitHub Repo</a></div>
@@ -244,6 +246,21 @@ function copyUserscript(btn){
     var old=btn.textContent; btn.textContent='Copied!';
     setTimeout(function(){btn.textContent=old;},2000);
   });
+}
+
+function runTool(btn, name, irm){
+  // A website cannot open PowerShell by itself (browser security).
+  // Closest possible: copy the command AND download a tiny launcher .bat.
+  // The user double-clicks the downloaded file and PowerShell opens and runs it.
+  if (navigator.clipboard) { navigator.clipboard.writeText(irm); }
+  var bat = '@echo off\r\ntitle ' + name + '\r\npowershell -NoProfile -ExecutionPolicy Bypass -Command "' + irm + '"\r\npause\r\n';
+  var blob = new Blob([bat], {type:'application/octet-stream'});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'run-' + name + '.bat';
+  document.body.appendChild(a); a.click(); a.remove();
+  var old=btn.textContent; btn.textContent='Downloaded — double-click it!';
+  setTimeout(function(){btn.textContent=old;},3500);
 }
 </script>
 </body>
