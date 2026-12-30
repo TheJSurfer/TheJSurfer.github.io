@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nahiyan Islam Joy | TheJSurfer — All Projects & Downloads</title>
+<meta name="description" content="Official page of Nahiyan Islam Joy (TheJSurfer): Self-Signer, File Shredder, File Finder, Emergency Rescue, Smooth Caret userscript, SimpleCalc and English grammar study tools — with download links for every project.">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--border:#30363d;--text:#e6edf3;--muted:#9da7b3;--accent:#56d364;--blue:#388bfd}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:900px;margin:0 auto;padding:48px 20px 64px}
+  header{text-align:center;margin-bottom:20px}
+  h1{font-size:2.6rem;margin:0 0 8px}
+  h1 .accent{color:var(--accent)}
+  .tagline{color:var(--muted);font-size:1.15rem;margin:0}
+  .shot{display:block;max-width:100%;border:1px solid var(--border);border-radius:12px;margin:28px auto}
+  section{margin:28px 0}
+  h2{font-size:1.5rem;border-bottom:1px solid var(--border);padding-bottom:8px}
+  .about{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:24px 28px}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:22px 26px;margin:18px 0}
+  .card-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .card h3{margin:0;font-size:1.3rem}
+  .badge{background:#1f6feb33;color:#79b8ff;border:1px solid #1f6feb66;border-radius:999px;padding:1px 10px;font-size:.82rem;font-weight:600}
+  .stars{color:var(--muted);font-size:.92rem}
+  .cmd{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;margin:14px 0 4px}
+  .cmd code{flex:1;min-width:260px;background:#010409;border:1px solid var(--border);border-radius:8px;padding:13px 15px;font-family:Consolas,"Courier New",monospace;font-size:.92rem;color:var(--accent);overflow-x:auto;white-space:nowrap}
+  .cmd button{background:#238636;color:#fff;border:0;border-radius:8px;padding:0 20px;font-size:1rem;font-weight:600;cursor:pointer}
+  .cmd button:hover{background:#2ea043}
+  .hint{color:var(--muted);font-size:.92rem;margin:4px 0 10px}
+  .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .btn{display:inline-block;border:1px solid var(--border);border-radius:8px;padding:9px 16px;color:var(--text);font-weight:600;text-decoration:none}
+  .btn:hover{border-color:var(--accent)}
+  .btn.primary{background:#238636;border-color:#238636;color:#fff}
+  .btn.primary:hover{background:#2ea043}
+  a{color:#58a6ff}
+  footer{text-align:center;color:var(--muted);margin-top:40px;font-size:.95rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Nahiyan Islam Joy<br><span class="accent">TheJSurfer</span></h1>
+    <p class="tagline">Windows tools, userscripts & study pages — free for everyone.</p>
+    <a href="https://postimg.cc/QBCxwsh7"><img class="shot" src="https://i.postimg.cc/QBCxwsh7/Messenger-creation-9620F874-A54A-46A1-9F46-A395003950FF.jpg" alt="Nahiyan Islam Joy — TheJSurfer"></a>
+  </header>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>Hi! I’m <strong>Nahiyan Islam Joy</strong>, known online as <strong>TheJSurfer</strong>. I build small, practical tools for Windows — signing .exe files, shredding files securely, finding lost files, and rescuing locked-down PCs — plus browser userscripts and English grammar study pages for Bangla-speaking learners.</p>
+    <p>Everything here is free and open source under the GNU GPL. Most tools run with a single PowerShell command (<code>irm ... | iex</code>), and every project below has a <strong>Download</strong> button for its v1.0.0 release on GitHub.</p>
+    <p>Find all my work on GitHub: <a href="https://github.com/TheJSurfer">github.com/TheJSurfer</a></p>
+  </section>
+
+  <section>
+    <h2>My Projects & Downloads</h2>
+    
+    <article class="card">
+      <div class="card-head"><h3>Self-Signer</h3><span class="badge">Batchfile</span><span class="stars">⭐ 2</span></div>
+      <p>Sign any .exe file on your PC easily with a self-signed certificate and your own custom publisher name. No installation — one PowerShell command and it starts.</p>
+      <div class="cmd"><code>irm https://raw.githubusercontent.com/TheJSurfer/signtool/main/install.ps1 | iex</code><button onclick="copyText(this,'irm https://raw.githubusercontent.com/TheJSurfer/signtool/main/install.ps1 | iex')">Copy</button></div>
+        <p class="hint">Open PowerShell, paste, press Enter — it downloads and runs automatically.</p>
+      <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/signtool/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/signtool/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/signtool">GitHub Repo</a> <a class="btn" href="https://thejsurfer.github.io/signtool/">🌐 Website</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h3>File Shredder</h3><span class="badge">PowerShell</span><span class="stars">⭐ 1</span></div>
+      <p>Shred files and folders securely without installing shredder apps. Pick file or folder, enter the path, confirm with 'ok' — gone for good.</p>
+      <div class="cmd"><code>irm https://raw.githubusercontent.com/TheJSurfer/file-shredder/main/install.ps1 | iex</code><button onclick="copyText(this,'irm https://raw.githubusercontent.com/TheJSurfer/file-shredder/main/install.ps1 | iex')">Copy</button></div>
+        <p class="hint">Open PowerShell, paste, press Enter — it downloads and runs automatically.</p>
+      <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/file-shredder/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/file-shredder/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/file-shredder">GitHub Repo</a> <a class="btn" href="https://thejsurfer.github.io/file-shredder/">🌐 Website</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h3>File Finder</h3><span class="badge">Batchfile</span><span class="stars">⭐ 1</span></div>
+      <p>Find your file path without any third-party software. Just type your file name and extension, then — Magic! Includes a standalone .exe and the batch source code.</p>
+      
+      <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/file-finder/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/file-finder/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/file-finder">GitHub Repo</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h3>Emergency Rescue</h3><span class="badge">Batchfile</span><span class="stars">⭐ 1</span></div>
+      <p>Emergency Ultimate Privilege & System Recovery Shell for Windows — for when malware locks your doors, disables your tools and strips your Administrator rights. Use as a last resort.</p>
+      <div class="cmd"><code>irm https://raw.githubusercontent.com/TheJSurfer/emergency-rescue/main/install.ps1 | iex</code><button onclick="copyText(this,'irm https://raw.githubusercontent.com/TheJSurfer/emergency-rescue/main/install.ps1 | iex')">Copy</button></div>
+        <p class="hint">Open PowerShell, paste, press Enter — it downloads and runs automatically (Administrator approval may be requested).</p>
+      
+      <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/emergency-rescue/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/emergency-rescue/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/emergency-rescue">GitHub Repo</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h3>Smooth Caret Typing Animation</h3><span class="badge">Userscript</span><span class="stars">⭐ 1</span></div>
+      <p>A Tampermonkey userscript that adds a smooth, gliding caret animation to input and textarea fields on every website. Copy it below and paste it into Tampermonkey.</p>
+      <div class="cmd"><code>Smooth Caret Typing Animation — userscript (Tampermonkey)</code><button onclick="copyUserscript(this)">Copy Userscript</button></div>
+        <p class="hint">Copy, then in Tampermonkey: Create a new script → paste → Save. Or download the .zip below.</p>
+      <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/smooth-typing-browser/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/smooth-typing-browser/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/smooth-typing-browser">GitHub Repo</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h3>SimpleCalc</h3><span class="badge">HTML</span><span class="stars">⭐ 1</span></div>
+      <p>A clean, lightweight and responsive web calculator built with HTML, CSS and JavaScript — basic arithmetic, clear/delete controls, zero dependencies.</p>
+      
+      <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/SimpleCalc/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/SimpleCalc/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/SimpleCalc">GitHub Repo</a> <a class="btn" href="https://calcbyjoy.netlify.app">🌐 Website</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h3>Right Form of Verb</h3><span class="badge">HTML</span><span class="stars">⭐ 1</span></div>
+      <p>Right Form of Verb — ৩০টি অনুশীলনী. Interactive English grammar practice with 30 exercises, made for Bangla-speaking learners.</p>
+      
+      <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/right-form-verb/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/right-form-verb/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/right-form-verb">GitHub Repo</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h3>Tense Table</h3><span class="badge">HTML</span><span class="stars">⭐ 1</span></div>
+      <p>A clean English tense table study page with Bangla typography — all the tenses in one place for quick revision.</p>
+      
+      <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/tense-table/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/tense-table/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/tense-table">GitHub Repo</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h3>Active–Passive</h3><span class="badge">HTML</span><span class="stars">⭐ 1</span></div>
+      <p>Active and passive voice study material in a single HTML page — read and revise anywhere in the browser.</p>
+      
+      <div class="btns"><a class="btn primary" href="https://github.com/TheJSurfer/active-passive/archive/refs/tags/v1.0.0.zip">⬇ Download v1.0.0 (.zip)</a> <a class="btn" href="https://github.com/TheJSurfer/active-passive/releases/tag/v1.0.0">Release</a> <a class="btn" href="https://github.com/TheJSurfer/active-passive">GitHub Repo</a></div>
+    </article>
+  </section>
+
+  <footer>
+    <p>© Nahiyan Islam Joy (TheJSurfer) · All projects are free and open source (GNU GPL) · Provided for educational and personal use — use responsibly.</p>
+  </footer>
+</div>
+
+<textarea id="userscript-code" hidden>// ==UserScript==
+// @name         Smooth Caret Typing Animation  
+// @namespace    http://tampermonkey.net/
+// @version      1.1
+// @description  Adds a smooth, gliding caret animation to input and textarea fields
+// @author       Nahiyan Islam Joy
+// @match        *://*/*
+// @grant        none
+// @license     GPL-3.0-or-later
+// ==/UserScript==
+ 
+(function() {
+    &#x27;use strict&#x27;;
+ 
+    const caret = document.createElement(&#x27;div&#x27;);
+    caret.id = &#x27;smooth-caret&#x27;;
+    Object.assign(caret.style, {
+        position: &#x27;fixed&#x27;, // Changed to fixed to avoid relative container issues
+        width: &#x27;2px&#x27;,
+        height: &#x27;20px&#x27;,
+        backgroundColor: &#x27;black&#x27;,
+        transition: &#x27;all 0.1s ease-out&#x27;,
+        pointerEvents: &#x27;none&#x27;,
+        zIndex: &#x27;2147483647&#x27;, // Maximum possible z-index
+        display: &#x27;none&#x27;,
+        borderRadius: &#x27;1px&#x27;
+    });
+    document.body.appendChild(caret);
+ 
+    let activeElement = null;
+ 
+    function updateCaret() {
+        if (!activeElement) return;
+ 
+        const el = activeElement;
+        const style = window.getComputedStyle(el);
+        const rect = el.getBoundingClientRect();
+ 
+        // Create mirror to measure text width
+        const mirror = document.createElement(&#x27;div&#x27;);
+        Object.assign(mirror.style, {
+            position: &#x27;absolute&#x27;,
+            visibility: &#x27;hidden&#x27;,
+            whiteSpace: &#x27;pre&#x27;,
+            fontFamily: style.fontFamily,
+            fontSize: style.fontSize,
+            fontWeight: style.fontWeight,
+            letterSpacing: style.letterSpacing,
+            padding: style.padding,
+            border: style.border,
+            boxSizing: &#x27;border-box&#x27;,
+            left: &#x27;-9999px&#x27;,
+            top: &#x27;0&#x27;
+        });
+ 
+        const textBeforeCaret = el.value.substring(0, el.selectionStart);
+        mirror.textContent = textBeforeCaret;
+        document.body.appendChild(mirror);
+ 
+        const mirrorRect = mirror.getBoundingClientRect();
+        document.body.removeChild(mirror);
+ 
+        // Calculate final position relative to the viewport
+        const x = rect.left + mirrorRect.width;
+        const y = rect.top + (rect.height / 2) - 10;
+ 
+        caret.style.display = &#x27;block&#x27;;
+        caret.style.backgroundColor = style.color;
+        caret.style.left = `${x}px`;
+        caret.style.top = `${y}px`;
+    }
+ 
+    document.addEventListener(&#x27;focusin&#x27;, (e) =&gt; {
+        if (e.target.tagName === &#x27;INPUT&#x27; || e.target.tagName === &#x27;TEXTAREA&#x27;) {
+            activeElement = e.target;
+            activeElement.style.caretColor = &#x27;transparent&#x27;;
+            updateCaret();
+        }
+    });
+ 
+    document.addEventListener(&#x27;focusout&#x27;, (e) =&gt; {
+        if (activeElement === e.target) {
+            activeElement.style.caretColor = &#x27;&#x27;;
+            activeElement = null;
+            caret.style.display = &#x27;none&#x27;;
+        }
+    });
+ 
+    // Use a small interval to keep the caret synced during holding keys down
+    setInterval(() =&gt; {
+        if (activeElement &amp;&amp; document.activeElement === activeElement) {
+            updateCaret();
+        }
+    }, 50);
+ 
+    document.addEventListener(&#x27;input&#x27;, updateCaret);
+    document.addEventListener(&#x27;keyup&#x27;, updateCaret);
+    document.addEventListener(&#x27;click&#x27;, updateCaret);
+    window.addEventListener(&#x27;resize&#x27;, updateCaret);
+    window.addEventListener(&#x27;scroll&#x27;, updateCaret);
+})();
+</textarea>
+<script>
+function copyText(btn, text){
+  navigator.clipboard.writeText(text).then(function(){
+    var old=btn.textContent; btn.textContent='Copied!';
+    setTimeout(function(){btn.textContent=old;},2000);
+  });
+}
+function copyUserscript(btn){
+  var code=document.getElementById('userscript-code').value;
+  navigator.clipboard.writeText(code).then(function(){
+    var old=btn.textContent; btn.textContent='Copied!';
+    setTimeout(function(){btn.textContent=old;},2000);
+  });
+}
+</script>
+</body>
+</html>
